@@ -1,0 +1,8 @@
+import { NextResponse } from "next/server"
+
+// POST /api/auth/logout
+export async function POST() {
+  const res = NextResponse.json({ success: true })
+  res.cookies.delete("auth_token")
+  return res
+}
